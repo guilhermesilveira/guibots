@@ -1,0 +1,3 @@
+.guibots/
+__pycache__/
+*.pyc

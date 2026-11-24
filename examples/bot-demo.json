@@ -1,0 +1,12 @@
+{
+  "id": "demo",
+  "name": "Bot de demonstração",
+  "responsibility": "Acompanhar a qualidade do catálogo de demonstração.",
+  "goal": "Identificar lacunas e registrar os resultados da revisão.",
+  "instructions": "Use apenas os dados do projeto de demonstração. Responda em português, cite os arquivos relevantes e reporte as decisões em termos concretos.",
+  "projects": {
+    "catalogo": {"path": "projeto-demo", "access": "read-only"}
+  },
+  "heartbeat_seconds": 3,
+  "state": "paused"
+}
